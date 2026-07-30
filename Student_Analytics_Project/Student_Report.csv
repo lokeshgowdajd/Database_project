@@ -1,0 +1,11 @@
+id,name,location,email,join_Date,subject,marks,Grade,Rank
+1,Lokesh,Karnataka,lokesh@example.com,2026-07-07,Mathematics,95,A,2.0
+2,Ananya Rao,Maharashtra,ananya@example.com,2026-05-01,Science,88,B,5.0
+3,Arjun Mehta,Delhi,arjun@example.com,2026-07-02,Mathematics,76,B,8.0
+4,Saniya Khan,Karnataka,saniya@example.com,2026-06-02,English,91,A,3.0
+5,Rahul Sharma,Uttar Pradesh,rahul@example.com,2026-07-03,Science,84,B,6.0
+6,Priya Nair,Kerala,priya@example.com,2026-07-04,History,89,B,4.0
+7,Vikram Das,West Bengal,vikram@example.com,2026-07-04,Mathematics,95,A,2.0
+8,Sneha Patel,Kerala,divya@example.com,2026-07-05,English,72,C,9.0
+9,Rohan Joshi,Madhya Pradesh,rohan@example.com,2026-05-06,Computer Science,98,A,1.0
+10,Divya Teja,Andhra Pradesh,divya@example.com,2026-07-07,Science,81,B,7.0
