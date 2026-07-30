@@ -116,7 +116,7 @@ LIMIT 1;
 
 
 ----------------------------
---Solve using CTEs
+--Solving using CTEs
 ----------------------------
 
 --Find the customer who has placed the maximum number of orders using Solve using CTEs
